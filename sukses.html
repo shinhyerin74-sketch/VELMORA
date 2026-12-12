@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velmora | Pesanan Berhasil</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {theme:{extend:{
+      fontFamily:{sans:['DM Sans','sans-serif'],serif:['Playfair Display','serif']},
+      colors:{
+        matcha:{50:'#f4f8f3',100:'#e4efe2',500:'#578754',600:'#426b40',800:'#2b442b'},
+        berry:{50:'#fff5f7',100:'#ffe4ea',500:'#f43f6e'},
+        cream:{100:'#fdf8f0'}
+      }
+    }}}
+  </script>
+</head>
+<body class="bg-gradient-to-br from-berry-50 via-cream-100 to-matcha-50 min-h-screen flex items-center justify-center p-4 font-sans">
+
+  <div class="max-w-md w-full bg-white/95 backdrop-blur-md p-8 sm:p-10 rounded-[2.5rem] shadow-xl border border-berry-100 text-center space-y-6">
+    <!-- Ikon Centang -->
+    <div class="w-20 h-20 bg-matcha-100 text-matcha-600 rounded-full flex items-center justify-center mx-auto text-4xl shadow-inner">
+      ✓
+    </div>
+
+    <div class="space-y-2">
+      <h1 class="font-serif text-3xl font-extrabold text-matcha-800">
+        Pesanan Berhasil Dibuat! ♡
+      </h1>
+      <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+        Terima kasih sudah memesan di <strong>Velmora</strong>. Silakan tunggu pesanan Anda, tim kami sedang menyiapkannya dengan penuh cinta! 🍓🍵
+      </p>
+    </div>
+
+    <div class="pt-4">
+      <a href="index.html" class="inline-block w-full py-3.5 px-6 rounded-full bg-gradient-to-r from-matcha-600 to-matcha-500 hover:from-matcha-700 hover:to-matcha-600 text-white font-bold text-sm shadow-md transition-all">
+        Kembali ke Beranda
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

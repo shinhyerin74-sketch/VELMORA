@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velmora | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            matcha: {
+              50: '#f4f8f3',
+              100: '#e4efe2',
+              200: '#c9dfc6',
+              300: '#a3c69f',
+              400: '#78a674',
+              500: '#578754',
+              600: '#426b40',
+              700: '#355534',
+              800: '#2b442b',
+              900: '#243824',
+            },
+            berry: {
+              50: '#fff5f7',
+              100: '#ffe4ea',
+              200: '#ffccd8',
+              300: '#ffa1b8',
+              400: '#ff6b91',
+              500: '#f43f6e',
+              600: '#e11d52',
+            },
+            cream: {
+              50: '#fffdf9',
+              100: '#fdf8f0',
+              200: '#f8eedc',
+            }
+          },
+          animation: {
+            'float': 'float 4s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-cream-50 text-stone-700 font-sans antialiased selection:bg-berry-200 selection:text-berry-600 overflow-x-hidden">
+
+  
+  <!-- NAVBAR -->
+  <header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#f3d8df]">
+    <nav class="px-8 md:px-16 py-5 relative">
+      <div class="flex justify-between items-center max-w-7xl mx-auto">
+        <!-- Logo -->
+        <a href="index.html" class="group flex items-center gap-3.5">
+          <img src="asset/logo1.png" class="h-14 sm:h-16 w-auto rounded-2xl shadow-sm group-hover:scale-105 transition-transform duration-300" alt="Strawberry Cake">
+          <span class="font-serif text-2xl sm:text-3xl font-extrabold tracking-wide bg-gradient-to-r from-matcha-700 via-matcha-600 to-berry-500 bg-clip-text text-transparent">
+            Velmora<span class="text-berry-500 text-xl sm:text-2xl ml-0.5">♡</span>
+          </span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <input type="checkbox" id="menu-toggle" class="peer hidden">
+        <label for="menu-toggle" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-2xl text-matcha-700 bg-matcha-100/70 hover:bg-matcha-200/70 cursor-pointer transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </label>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-6 lg:gap-8">
+          <a href="index.html" class="text-sm font-bold text-berry-500 transition-colors">Home</a>
+          <a href="produk.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Produk</a>
+          <a href="testimoni.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Testimoni</a>
+          <a href="tentang.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Tentang</a>
+          <a href="kontak.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Kontak</a>
+          <a href="pesan.html" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-matcha-600 to-matcha-500 hover:from-matcha-700 hover:to-matcha-600 text-white text-sm font-bold shadow-md shadow-matcha-500/20 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">
+            Pesan Sekarang
+          </a>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div class="hidden peer-checked:block md:peer-checked:hidden absolute top-full left-0 w-full bg-cream-50/95 backdrop-blur-lg border-b border-berry-100 px-6 pt-3 pb-6 space-y-3 shadow-xl">
+          <a href="index.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Home</a>
+          <a href="produk.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Produk</a>
+          <a href="testimoni.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Testimoni</a>
+          <a href="tentang.html" class="block py-2.5 px-4 rounded-xl bg-berry-50 text-berry-600 font-bold">Tentang</a>
+          <a href="kontak.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Kontak</a>
+          <a href="pesan.html" class="block text-center mt-2 py-3 px-4 rounded-full bg-matcha-600 text-white font-bold shadow-md">Pesan Sekarang</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (HOME) -->
+    <section id="home" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-gradient-to-br from-berry-50 via-cream-50 to-matcha-50">
+      <!-- Decorative Pastel Blobs -->
+      <div class="absolute -top-24 -left-24 w-80 h-80 bg-berry-200/40 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute top-1/2 -right-24 w-96 h-96 bg-matcha-200/40 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-6 text-center lg:text-left space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-berry-200/80 text-berry-500 text-xs sm:text-sm font-bold shadow-sm">
+              <span>♡ A Little Sweetness Every Day</span>
+            </div>
+            
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-matcha-800 leading-[1.15]">
+              Sweet Treats, <span class="text-berry-500 block sm:inline">Happy Hearts!</span>
+            </h1>
+            
+            <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
+              Selamat datang di Velmora! Nikmati berbagai pilihan dessert
+              manis dan minuman matcha yang dibuat untuk menemani hari-harimu.
+            </p>
+            
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+              <a href="produk.html" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-berry-500 to-berry-400 hover:from-berry-600 hover:to-berry-500 text-white font-bold shadow-lg shadow-berry-500/25 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
+                Lihat Menu ♡
+              </a>
+              <a href="tentang.html" class="px-7 py-3.5 rounded-full bg-white hover:bg-matcha-50 text-matcha-700 border-2 border-matcha-200 font-bold hover:-translate-y-0.5 transition-all duration-300">
+                Tentang Kami
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Right Image -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <div class="absolute inset-0 bg-gradient-to-tr from-matcha-300 to-berry-300 rounded-[2.5rem] rotate-3 scale-102 opacity-40"></div>
+              <img 
+                src="asset/herovelmora.png" 
+                alt="Kue manis Velmora" 
+                class="relative rounded-[2.5rem] w-full h-[360px] sm:h-[440px] object-cover shadow-2xl border-4 border-white"
+              >
+              <!-- Floating Badge -->
+              <div class="animate-float absolute -bottom-5 left-6 sm:-left-6 bg-white/95 backdrop-blur-md px-5 py-3.5 rounded-2xl shadow-xl border border-berry-100 flex items-center gap-3">
+                <span class="w-10 h-10 rounded-full bg-berry-100 flex items-center justify-center text-lg">🎀</span>
+                <div>
+                  <p class="font-bold text-matcha-800 text-sm">Made with love ♡</p>
+                  <p class="text-xs text-stone-500">Freshly baked & brewed daily</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="py-12 -mt-8 relative z-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Feature 1 -->
+          <div class="bg-white/95 backdrop-blur-sm p-6 sm:p-7 rounded-3xl border border-berry-100 shadow-lg shadow-stone-200/40 hover:-translate-y-1 transition-all duration-300 flex items-center gap-4">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-berry-50 border border-berry-100 flex items-center justify-center text-2xl">
+              🍓
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-lg text-matcha-800">Fresh Ingredients</h3>
+              <p class="text-sm text-stone-500 mt-0.5">Dibuat dengan bahan pilihan.</p>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-white/95 backdrop-blur-sm p-6 sm:p-7 rounded-3xl border border-matcha-100 shadow-lg shadow-stone-200/40 hover:-translate-y-1 transition-all duration-300 flex items-center gap-4">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-matcha-50 border border-matcha-100 flex items-center justify-center text-2xl">
+              🍵
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-lg text-matcha-800">Delicious Matcha</h3>
+              <p class="text-sm text-stone-500 mt-0.5">Rasa matcha yang nikmat.</p>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-white/95 backdrop-blur-sm p-6 sm:p-7 rounded-3xl border border-berry-100 shadow-lg shadow-stone-200/40 hover:-translate-y-1 transition-all duration-300 flex items-center gap-4">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-berry-50 border border-berry-100 flex items-center justify-center text-2xl">
+              🎀
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-lg text-matcha-800">Made with Love</h3>
+              <p class="text-sm text-stone-500 mt-0.5">Setiap produk dibuat sepenuh hati.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PRODUK SECTION -->
+    <section id="produk" class="py-20 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-matcha-100/80 text-matcha-700 text-xs font-bold uppercase tracking-wider">
+            Our Sweet Collection
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-matcha-800">
+            Discover Our Menu
+          </h2>
+          <p class="text-stone-600 text-base sm:text-lg">
+            Pilihan manis yang siap membuat harimu lebih menyenangkan ♡
+          </p>
+        </div>
+
+        <!-- Category 1: Menu Favorit (3 Item) -->
+        <div class="mb-16">
+          <div class="flex items-center gap-3 mb-8">
+            <span class="text-2xl bg-matcha-100 p-2.5 rounded-2xl"></span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-matcha-800">Menu favorit</h3>
+            <div class="h-px bg-matcha-200/70 flex-1 ml-2"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Item 1 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/dirty matcha.jpeg" alt="Dirty Matcha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Dirty Matcha</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Matcha dengan perpaduan kopi dan susu.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp26.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/strawberry matcha.jpg" alt="Strawberry Matcha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Strawberry Matcha</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Matcha segar dengan rasa strawberry.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp25.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha ice cream.jpeg" alt="Matcha Soft Ice Cream" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Soft Ice Cream</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Es krim matcha yang lembut dan dingin.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp18.000</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TESTIMONI SECTION (3 ITEM) -->
+    <section id="testimoni" class="py-20 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-berry-100/80 text-berry-600 text-xs font-bold uppercase tracking-wider">
+            Sweet Words
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-matcha-800">
+            What They Say
+          </h2>
+          <p class="text-stone-600 text-base sm:text-lg">
+            Beberapa kesan pelanggan tentang Velmora.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Testimonial 1 -->
+          <div class="bg-white p-6 rounded-3xl border border-berry-100/80 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-stone-600 text-sm leading-relaxed italic">"Matcha latte-nya enak banget, rasanya creamy dan tidak terlalu manis!"</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-stone-100 font-bold text-xs text-matcha-700">♡ Matcha Lover</div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-white p-6 rounded-3xl border border-matcha-100/80 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-stone-600 text-sm leading-relaxed italic">"Dessert-nya cantik dan rasanya enak. Cocok untuk teman santai."</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-stone-100 font-bold text-xs text-berry-500">♡ Sweet Tooth</div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="bg-white p-6 rounded-3xl border border-berry-100/80 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-stone-600 text-sm leading-relaxed italic">"Strawberry Layer Cake-nya juara banget! Lembut, manisnya pas, dan buahnya segar."</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-stone-100 font-bold text-xs text-matcha-700">♡ Cake Enthusiast</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TENTANG SECTION -->
+    <section id="tentang" class="py-20 bg-gradient-to-b from-matcha-50/70 to-berry-50/60 border-y border-berry-100/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- About Image -->
+          <div class="lg:col-span-5">
+            <div class="relative">
+              <div class="absolute -inset-3 bg-gradient-to-tr from-berry-200 to-matcha-200 rounded-[2.5rem] -rotate-2 opacity-60"></div>
+              <img 
+                src="asset/herovelmora.png" 
+                alt="Dessert Velmora" 
+                class="relative rounded-[2.25rem] w-full h-[380px] sm:h-[460px] object-cover shadow-xl border-4 border-white"
+              >
+            </div>
+          </div>
+
+          <!-- About Text & Team -->
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-berry-100 text-berry-600 text-xs font-bold uppercase tracking-wider">
+              A Little Story
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-matcha-800">
+              About Velmora ♡
+            </h2>
+            <p class="text-stone-600 text-base sm:text-lg leading-relaxed">
+              Velmora merupakan brand dessert dan minuman yang menghadirkan
+              berbagai pilihan makanan manis serta minuman matcha dengan
+              tampilan menarik dan rasa yang nikmat.
+            </p>
+            <p class="text-stone-600 text-base sm:text-lg leading-relaxed">
+              Kami percaya bahwa makanan manis dapat menjadi bagian kecil
+              yang membuat hari terasa lebih menyenangkan.
+            </p>
+
+            <!-- Our Team -->
+            <div class="pt-4">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-matcha-700">Our Team 🎀</h3>
+              </div>
+
+              <!-- TIM PENGEMBANG (3 ORANG) -->
+                    <div class="border-t border-gray-100 pt-10">
+                        <div class="text-center mb-8">
+                            <span class="inline-block bg-[#fbe5eb] text-[#d1627c] font-bold text-xs px-3 py-1 rounded-full mb-2">DEVELOPER</span>
+                            <h3 class="text-2xl font-bold">Kenalan dengan Tim Kami</h3>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <!-- Anggota 1 -->
+                            <div class="bg-[#fdf8f9] p-6 rounded-2xl border border-[#f4dbe3] text-center">
+                                <img src="asset/devi.jpeg" alt="Foto Anggota 1" class="w-24 h-24 object-cover rounded-full mx-auto mb-4 border-2 border-[#d1627c]">
+                                <h4 class="font-bold text-base">DEVI INDRIYANI</h4>
+                                <p class="text-xs text-gray-500 mt-0.5">Kelas: XI PPLG 1</p>
+                            </div>
+                            <!-- Anggota 2 -->
+                            <div class="bg-[#fdf8f9] p-6 rounded-2xl border border-[#f4dbe3]  text-center">
+                                <img src="asset/shafa.jpeg" alt="Foto Anggota 2" class="w-24 h-24 object-cover rounded-full mx-auto mb-4 border-2 border-[#3b5344]">
+                                <h4 class="font-bold text-base">SHAFA ISHMATUNNISA</h4>
+                                <p class="text-xs text-gray-500 mt-0.5">Kelas: XI PPLG 1</p>
+                            </div>
+                            <!-- Anggota 3 -->
+                            <div class="bg-[#fdf8f9] p-6 rounded-2xl border border-[#f4dbe3] text-center">
+                                <img src="asset/nisa.jpeg" alt="Foto Anggota 3" class="w-24 h-24 object-cover rounded-full mx-auto mb-4 border-2 border-[#d1627c]">
+                                <h4 class="font-bold text-base">ANNISA SYAFIRA.R</h4>
+                                <p class="text-xs text-gray-500 mt-0.5">Kelas: XI PPLG 1</p>
+                            </div>
+                        </div>
+                    </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. KONTAK SECTION -->
+    <section id="kontak" class="py-20 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-matcha-100 text-matcha-700 text-xs font-bold uppercase tracking-wider">
+            Get in Touch
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-matcha-800">
+            Hubungi & Kunjungi Kami
+          </h2>
+          <p class="text-stone-600 text-base sm:text-lg">
+            Punya pertanyaan atau ingin kerja sama? Hubungi kami melalui informasi di bawah ini!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Lokasi -->
+          <div class="bg-white p-8 rounded-3xl border border-berry-100 shadow-sm text-center space-y-4">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-berry-50 border border-berry-100 flex items-center justify-center text-3xl shadow-inner">📍</div>
+            <h3 class="font-serif font-bold text-xl text-matcha-800">Lokasi Kami</h3>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Jl. Matcha Manis No. 123<br>Bandung, Jawa Barat<br>
+              <span class="text-xs font-semibold text-berry-500 block mt-1">(Basecamp XI PPLG 1)</span>
+            </p>
+          </div>
+
+          <!-- WhatsApp / Telepon (Aktif Link) -->
+          <div class="bg-white p-8 rounded-3xl border border-matcha-100 shadow-sm text-center space-y-4 flex flex-col justify-between">
+            <div>
+              <div class="w-16 h-16 mx-auto rounded-2xl bg-matcha-50 border border-matcha-100 flex items-center justify-center text-3xl shadow-inner">📞</div>
+              <h3 class="font-serif font-bold text-xl text-matcha-800 mt-4">WhatsApp / Telepon</h3>
+              <p class="text-stone-500 text-sm leading-relaxed mt-2">
+                Butuh respon cepat untuk pesanan khusus?
+              </p>
+            </div>
+            <div>
+              <a href="https://wa.me/6289602774836" target="_blank" class="inline-block font-bold text-matcha-700 hover:text-berry-500 bg-matcha-50 hover:bg-matcha-100 py-2.5 px-4 rounded-xl transition-colors text-sm">
+                +62 896-0277-4836 ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Jam Operasional -->
+          <div class="bg-white p-8 rounded-3xl border border-berry-100 shadow-sm text-center space-y-4">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-berry-50 border border-berry-100 flex items-center justify-center text-3xl shadow-inner">⏰</div>
+            <h3 class="font-serif font-bold text-xl text-matcha-800">Jam Operasional</h3>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Senin - Minggu<br>10.00 - 21.00 WIB<br>
+              <span class="text-xs font-semibold text-berry-500 block mt-1">Buka Setiap Hari ♡</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+   
+    <!-- 6. PESAN SECTION -->
+    <section id="pesan" class="py-20 bg-gradient-to-br from-berry-50 via-cream-100 to-matcha-50 relative overflow-hidden">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-10 space-y-3">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-matcha-100 text-matcha-700 text-xs font-bold uppercase tracking-wider">
+            Let's Order
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-matcha-800">
+            Place Your Order
+          </h2>
+          <p class="text-stone-600 text-base sm:text-lg">
+            Isi formulir berikut untuk membuat pesananmu.
+          </p>
+        </div>
+
+        <div class="bg-white/95 backdrop-blur-md p-6 sm:p-10 rounded-[2.5rem] shadow-xl shadow-berry-900/5 border border-berry-100">
+          <form id="orderForm" action="#" method="POST" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- Nama Lengkap -->
+              <div>
+                <label for="nama" class="block text-sm font-bold text-matcha-800 mb-2">Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Masukkan nama kamu" required class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-stone-200 focus:border-berry-400 focus:ring-4 focus:ring-berry-100 outline-none transition-all text-sm">
+              </div>
+
+              <!-- Nomor Telepon -->
+              <div>
+                <label for="telepon" class="block text-sm font-bold text-matcha-800 mb-2">Nomor Telepon</label>
+                <input type="tel" id="telepon" placeholder="Masukkan nomor telepon" required class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-stone-200 focus:border-berry-400 focus:ring-4 focus:ring-berry-100 outline-none transition-all text-sm">
+              </div>
+
+              <!-- Pilih Produk -->
+              <div class="sm:col-span-2">
+                <label for="produkPilihan" class="block text-sm font-bold text-matcha-800 mb-2">Pilih Produk</label>
+                <select id="produkPilihan" required class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-stone-200 focus:border-matcha-400 focus:ring-4 focus:ring-matcha-100 outline-none transition-all text-sm">
+                  <option value="">-- Pilih menu --</option>
+                  <option value="Matcha Latte">Matcha Latte</option>
+                  <option value="Matcha Frappe">Matcha Frappe</option>
+                  <option value="Dirty Matcha">Dirty Matcha</option>
+                  <option value="Strawberry Matcha">Strawberry Matcha</option>
+                  <option value="Creamy Cheese Matcha">Creamy Cheese Matcha</option>
+                  <option value="Strawberry Matcha Latte">Strawberry Matcha Latte</option>
+                  <option value="Strawberry Layer Cake">Strawberry Layer Cake</option>
+                  <option value="Sakura Mille Crepes">Sakura Mille Crepes</option>
+                  <option value="Berry Mousse Cheesecake">Berry Mousse Cheesecake</option>
+                  <option value="Matcha Roll Cake">Matcha Roll Cake</option>
+                  <option value="Matcha Mille Crepes">Matcha Mille Crepes</option>
+                  <option value="Matcha Pancake">Matcha Pancake</option>
+                  <option value="Matcha Soft Ice Cream">Matcha Soft Ice Cream</option>
+                  <option value="Strawberry Soft Ice Cream">Strawberry Soft Ice Cream</option>
+                </select>
+              </div>
+
+              <!-- Jumlah Pesanan -->
+              <div>
+                <label for="jumlah" class="block text-sm font-bold text-matcha-800 mb-2">Jumlah Pesanan</label>
+                <input type="number" id="jumlah" min="1" value="1" required class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-stone-200 focus:border-berry-400 focus:ring-4 focus:ring-berry-100 outline-none transition-all text-sm">
+              </div>
+
+              <!-- Tanggal Pemesanan -->
+              <div>
+                <label for="tanggal" class="block text-sm font-bold text-matcha-800 mb-2">Tanggal Pemesanan</label>
+                <input type="date" id="tanggal" required class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-stone-200 focus:border-berry-400 focus:ring-4 focus:ring-berry-100 outline-none transition-all text-sm">
+              </div>
+
+             <!-- Alamat Pemesan-->
+              <div class="sm:col-span-2">
+              <label for="Alamat" class="block text-sm font-bold text-matcha-800 mb-2">Alamat</label>
+              <textarea id="Alamat" rows="3" placeholder="Tuliskan alamat anda" class="w-full px-4 py-3 round-2xl bg-cream-50 border-stone-200 focus:border-matcha-400 focus:ring-4 focus:ring-matcha-100 outline-none transition-all text-sm"></textarea>
+              </div>
+              <!-- Catatan Tambahan -->
+              <div class="sm:col-span-2">
+                <label for="catatan" class="block text-sm font-bold text-matcha-800 mb-2">Catatan Tambahan</label>
+                <textarea id="catatan" rows="3" placeholder="Tulis catatan pesanan jika ada..." class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-stone-200 focus:border-matcha-400 focus:ring-4 focus:ring-matcha-100 outline-none transition-all text-sm"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-full bg-gradient-to-r from-matcha-600 via-matcha-500 to-berry-500 hover:from-matcha-700 hover:to-berry-600 text-white font-extrabold text-base shadow-lg shadow-matcha-500/20 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 cursor-pointer">
+              Kirim Pesanan ♡
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-matcha-900 text-matcha-100 pt-16 pb-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-matcha-800">
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <div class="font-serif text-3xl font-extrabold text-white">Velmora <span class="text-berry-400">♡</span></div>
+          <p class="text-matcha-200 text-sm leading-relaxed max-w-xs">
+            Sweet cakes, lovely matcha, and little moments of happiness.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3">
+          <h3 class="font-serif text-lg font-bold text-white">Quick Links</h3>
+          <div class="flex flex-col space-y-2 text-sm">
+            <a href="index.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Home</a>
+            <a href="produk.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Produk</a>
+            <a href="testimoni.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Testimoni</a>
+            <a href="tentang.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Tentang Kami</a>
+            <a href="kontak.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Kontak</a>
+            <a href="pesan.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Pemesanan</a>
+          </div>
+        </div> 
+
+        <!-- Motto -->
+        <div class="space-y-3">
+          <h3 class="font-serif text-lg font-bold text-white">Our Motto</h3>
+          <p class="text-matcha-200 text-sm">Made with love, served with sweetness. 🍓</p>
+          <p class="text-berry-300 font-semibold text-sm">Thank you for visiting Velmora!</p>
+        </div>
+      </div>
+
+      <div class="pt-8 text-center text-xs sm:text-sm text-matcha-300 space-y-1">
+        <p>© 2026 Velmora. All Rights Reserved.</p>
+        <p class="font-bold text-berry-300">Created by Kelompok 6 ♡</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html

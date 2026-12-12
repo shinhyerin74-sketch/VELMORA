@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velmora | Produk</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {theme:{extend:{
+      fontFamily:{sans:['DM Sans','sans-serif'],serif:['Playfair Display','serif']},
+      colors:{
+        matcha:{50:'#f4f8f3',100:'#e4efe2',200:'#c9dfc6',300:'#a3c69f',400:'#78a674',500:'#578754',600:'#426b40',700:'#355534',800:'#2b442b',900:'#243824'},
+        berry:{50:'#fff5f7',100:'#ffe4ea',200:'#ffccd8',300:'#ffa1b8',400:'#ff6b91',500:'#f43f6e',600:'#e11d52'},
+        cream:{50:'#fffdf9',100:'#fdf8f0',200:'#f8eedc'}
+      }
+    }}}
+  </script>
+</head>
+<body class="bg-cream-50 text-stone-700 font-sans antialiased selection:bg-berry-200 selection:text-berry-600 overflow-x-hidden">
+
+   <!-- NAVBAR -->
+  <header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#f3d8df]">
+    <nav class="px-8 md:px-16 py-5 relative">
+      <div class="flex justify-between items-center max-w-7xl mx-auto">
+        <!-- Logo -->
+        <a href="index.html" class="group flex items-center gap-3.5">
+          <img src="asset/logo1.png" class="h-14 sm:h-16 w-auto rounded-2xl shadow-sm group-hover:scale-105 transition-transform duration-300" alt="Strawberry Cake">
+          <span class="font-serif text-2xl sm:text-3xl font-extrabold tracking-wide bg-gradient-to-r from-matcha-700 via-matcha-600 to-berry-500 bg-clip-text text-transparent">
+            Velmora<span class="text-berry-500 text-xl sm:text-2xl ml-0.5">♡</span>
+          </span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <input type="checkbox" id="menu-toggle" class="peer hidden">
+        <label for="menu-toggle" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-2xl text-matcha-700 bg-matcha-100/70 hover:bg-matcha-200/70 cursor-pointer transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </label>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-6 lg:gap-8">
+          <a href="index.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Home</a>
+          <a href="produk.html" class="text-sm font-bold text-berry-500 transition-colors">Produk</a>
+          <a href="testimoni.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Testimoni</a>
+          <a href="tentang.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Tentang</a>
+          <a href="kontak.html" class="text-sm font-semibold text-stone-600 hover:text-matcha-600 transition-colors">Kontak</a>
+          <a href="pesan.html" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-matcha-600 to-matcha-500 hover:from-matcha-700 hover:to-matcha-600 text-white text-sm font-bold shadow-md shadow-matcha-500/20 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">
+            Pesan Sekarang
+          </a>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div class="hidden peer-checked:block md:peer-checked:hidden absolute top-full left-0 w-full bg-cream-50/95 backdrop-blur-lg border-b border-berry-100 px-6 pt-3 pb-6 space-y-3 shadow-xl">
+          <a href="index.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Home</a>
+          <a href="produk.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Produk</a>
+          <a href="testimoni.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Testimoni</a>
+          <a href="tentang.html" class="block py-2.5 px-4 rounded-xl bg-berry-50 text-berry-600 font-bold">Tentang</a>
+          <a href="kontak.html" class="block py-2.5 px-4 rounded-xl text-stone-600 hover:bg-matcha-50 hover:text-matcha-700 font-semibold transition-colors">Kontak</a>
+          <a href="pesan.html" class="block text-center mt-2 py-3 px-4 rounded-full bg-matcha-600 text-white font-bold shadow-md">Pesan Sekarang</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- PRODUK SECTION -->
+    <section id="produk" class="py-20 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-matcha-100/80 text-matcha-700 text-xs font-bold uppercase tracking-wider">
+            Our Sweet Collection
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-matcha-800">
+            Discover Our Menu
+          </h2>
+          <p class="text-stone-600 text-base sm:text-lg">
+            Pilihan manis yang siap membuat harimu lebih menyenangkan ♡
+          </p>
+        </div>
+
+        <!-- Category 1: Matcha Drinks -->
+        <div class="mb-16">
+          <div class="flex items-center gap-3 mb-8">
+            <span class="text-2xl bg-matcha-100 p-2.5 rounded-2xl">🍵</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-matcha-800">Matcha Drinks</h3>
+            <div class="h-px bg-matcha-200/70 flex-1 ml-2"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Item 1 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha latte.jpeg" " alt="Matcha Latte" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Latte</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Perpaduan matcha dan susu yang creamy.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp22.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha frappe.jpeg"  alt="Matcha Frappe" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Frappe</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Minuman matcha dingin yang menyegarkan.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp27.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/dirty matcha.jpeg" alt="Dirty Matcha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Dirty Matcha</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Matcha dengan perpaduan kopi dan susu.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp26.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/strawberry matcha.jpg" alt="Strawberry Matcha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Strawberry Matcha</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Matcha segar dengan rasa strawberry.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp25.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 5 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/creamy cheese matcha.jpg" alt="Creamy Cheese Matcha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Creamy Cheese Matcha</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Matcha lembut dengan topping cream cheese.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp28.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 6 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/stowberry matcha latte.jpeg"  alt="Strawberry Matcha Latte" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Strawberry Matcha Latte</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Susu creamy dengan strawberry dan matcha.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp28.000</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category 2: Sweet Cakes -->
+        <div class="mb-16">
+          <div class="flex items-center gap-3 mb-8">
+            <span class="text-2xl bg-berry-100 p-2.5 rounded-2xl">🍰</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-matcha-800">Sweet Cakes</h3>
+            <div class="h-px bg-berry-200/70 flex-1 ml-2"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Cake 1 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-berry-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/strawberry layer cake.jpeg" alt="Strawberry Layer Cake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Strawberry Layer Cake</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Kue lembut dengan lapisan strawberry.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp32.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cake 2 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-berry-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/sakura mille crepes.jpeg"  alt="Sakura Mille Crepes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Sakura Mille Crepes</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Crepes berlapis dengan tekstur lembut.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp35.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cake 3 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-berry-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/berry mousse cheesecakae.jpeg"  alt="Berry Mousse Cheesecake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Berry Mousse Cheesecake</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Cheesecake lembut dengan rasa berry.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp34.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cake 4 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha roll cake.jpeg" alt="Matcha Roll Cake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Roll Cake</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Roll cake dengan aroma matcha yang khas.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp37.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cake 5 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha milk crepes.jpeg"  alt="Matcha Mille Crepes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Mille Crepes</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Lapisan crepes dengan cream matcha.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp37.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cake 6 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha pangkek.jpeg"  alt="Matcha Pancake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Pancake</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Pancake lembut dengan rasa matcha.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp37.000</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category 3: Sweet Ice Cream -->
+        <div>
+          <div class="flex items-center gap-3 mb-8">
+            <span class="text-2xl bg-cream-200 p-2.5 rounded-2xl">🍦</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-matcha-800">Sweet Ice Cream</h3>
+            <div class="h-px bg-berry-200/70 flex-1 ml-2"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Ice Cream 1 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-matcha-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-matcha-50">
+                <img src="asset/matcha ice cream.jpeg"  alt="Matcha Soft Ice Cream" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Matcha Soft Ice Cream</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Es krim matcha yang lembut dan dingin.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp18.000</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ice Cream 2 -->
+            <article class="group bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl hover:shadow-berry-900/5 transition-all duration-300 flex flex-col">
+              <div class="relative h-56 overflow-hidden bg-berry-50">
+                <img src="asset/strawberry ice cream.jpeg"alt="Strawberry Soft Ice Cream" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-serif font-bold text-xl text-matcha-800 group-hover:text-berry-500 transition-colors">Strawberry Soft Ice Cream</h4>
+                  <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Es krim strawberry dengan rasa manis segar.</p>
+                </div>
+                <div class="flex items-center justify-between pt-5 mt-4 border-t border-stone-100">
+                  <span class="font-extrabold text-lg text-matcha-700">Rp20.000</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  <!-- FOOTER -->
+  <footer class="bg-matcha-900 text-matcha-100 pt-16 pb-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-matcha-800">
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <div class="font-serif text-3xl font-extrabold text-white">Velmora <span class="text-berry-400">♡</span></div>
+          <p class="text-matcha-200 text-sm leading-relaxed max-w-xs">
+            Sweet cakes, lovely matcha, and little moments of happiness.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3">
+          <h3 class="font-serif text-lg font-bold text-white">Quick Links</h3>
+          <div class="flex flex-col space-y-2 text-sm">
+            <a href="index.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Home</a>
+            <a href="produk.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Produk</a>
+            <a href="testimoni.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Testimoni</a>
+            <a href="tentang.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Tentang Kami</a>
+            <a href="kontak.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Kontak</a>
+            <a href="pesan.html" class="text-matcha-200 hover:text-berry-300 transition-colors w-fit">Pemesanan</a>
+          </div>
+        </div>
+
+        <!-- Motto -->
+        <div class="space-y-3">
+          <h3 class="font-serif text-lg font-bold text-white">Our Motto</h3>
+          <p class="text-matcha-200 text-sm">Made with love, served with sweetness. 🍓</p>
+          <p class="text-berry-300 font-semibold text-sm">Thank you for visiting Velmora!</p>
+        </div>
+      </div>
+
+      <div class="pt-8 text-center text-xs sm:text-sm text-matcha-300 space-y-1">
+        <p>© 2026 Velmora. All Rights Reserved.</p>
+        <p class="font-bold text-berry-300">Created by Kelompok 6 ♡</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
